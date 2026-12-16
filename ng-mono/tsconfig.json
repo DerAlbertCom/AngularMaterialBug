@@ -1,7 +1,6 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
-    "baseUrl": "./",
     "outDir": "./dist/out-tsc",
     "sourceMap": true,
     "esModuleInterop": true,
@@ -12,10 +11,9 @@
     "importHelpers": true,
     "strict": true,
     "target": "ES2022",
-    "lib": ["es2020", "dom"],
     "paths": {
-      "@dummy/unity-lib": ["projects/unity-lib/src/public-api.ts"],
-      "@dummy/unity-lib/confirm": ["projects/unity-lib/confirm/src/public_api.ts"],
+      "@dummy/unity-lib": ["./projects/unity-lib/src/public-api.ts"],
+      "@dummy/unity-lib/confirm": ["./projects/unity-lib/confirm/src/public_api.ts"]
     }
   },
   "angularCompilerOptions": {
